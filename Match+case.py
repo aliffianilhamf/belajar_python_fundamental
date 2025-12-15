@@ -18,4 +18,3 @@ match operator :
         print("Operator tidak valid")
         
         
-print("Program Selesai")
