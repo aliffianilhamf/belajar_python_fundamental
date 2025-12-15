@@ -14,22 +14,6 @@ def sum(a, b, c):
     return a + b + c
 
 
-# Fungsi multiply untuk mengalikan tiga bilangan
-def multiply(a, b, c):
-    """
-    Fungsi untuk mengalikan tiga bilangan
-    
-    Args:
-        a (float): Bilangan pertama
-        b (float): Bilangan kedua
-        c (float): Bilangan ketiga
-    
-    Returns:
-        float: Hasil perkalian a * b * c
-    """
-    
-    result = a * b * c
-    return result
 
 def pangkat(a, b):
     result = a
